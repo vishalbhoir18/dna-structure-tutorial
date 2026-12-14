@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>II. The B-DNA Double Helix — An Introduction to DNA Structure</title>
+<meta name="description" content="Antiparallel strands, base pairing and hydrogen bonding, complementarity, replication, and the chemistry of the major and minor grooves, on the 1BNA crystal structure.">
+<meta name="author" content="Vishal Bhoir">
+<meta name="theme-color" content="#3c335d">
+<link rel="canonical" href="https://vishalbhoir18.github.io/dna-structure-tutorial/section2.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="An Introduction to DNA Structure">
+<meta property="og:title" content="II. The B-DNA Double Helix — An Introduction to DNA Structure">
+<meta property="og:description" content="Antiparallel strands, base pairing and hydrogen bonding, complementarity, replication, and the chemistry of the major and minor grooves, on the 1BNA crystal structure.">
+<meta property="og:url" content="https://vishalbhoir18.github.io/dna-structure-tutorial/section2.html">
+<meta property="og:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rotating 3D model of the B-DNA double helix beside the title An Introduction to DNA Structure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="II. The B-DNA Double Helix — An Introduction to DNA Structure">
+<meta name="twitter:description" content="Antiparallel strands, base pairing and hydrogen bonding, complementarity, replication, and the chemistry of the major and minor grooves, on the 1BNA crystal structure.">
+<meta name="twitter:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<link rel="stylesheet" href="css/tutorial.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <h1>An Introduction to DNA Structure</h1>
+    <nav>
+      <a href="index.html">Contents</a>
+      <a href="section1.html">I. The Polymer</a>
+      <a href="section2.html" aria-current="page">II. The Double Helix</a>
+      <a href="section3.html">III. Conformers</a>
+      <a href="#" id="themeToggle" role="button">◐</a>
+    </nav>
+  </div>
+</header>
+
+<main class="tutorial">
+
+  <div class="stage">
+    <div class="viewer-shell">
+      <div class="viewer" id="viewer"
+           data-pdb="pdbs/bdna.pdb"
+           data-ready="B-DNA: the Drew–Dickerson dodecamer, CGCGAATTCGCG (PDB 1BNA)."></div>
+      <div class="caption-bar">
+        <span class="dot"></span>
+        <span class="caption-text">Loading molecule…</span>
+      </div>
+    </div>
+    <div class="stage-tools">
+      <button class="tool-btn" id="resetBtn">Reset view</button>
+      <button class="tool-btn" id="spinBtn" aria-pressed="false">Spin</button>
+    </div>
+    <p class="hint">
+      Drag to rotate · scroll or pinch to zoom · some steps swap in a close-up of two
+      base pairs, and <em>Reset view</em> brings the helix back.
+    </p>
+  </div>
+
+  <div class="narrative">
+
+    <h2>II. The B-DNA Double Helix</h2>
+    <p class="kicker">Section two of three · about 20 minutes</p>
+
+    <p>
+      What you are looking at now is not a model built to illustrate a textbook — it is a
+      real crystal structure. The <strong>Drew–Dickerson dodecamer</strong>, sequence
+      CGCGAATTCGCG, solved in 1981 and deposited as PDB entry <strong>1BNA</strong>. It was
+      the first high-resolution structure of B-form DNA, and nearly everything quoted about
+      B-DNA dimensions traces back to it and its relatives. Every distance measured in this
+      section is measured on these coordinates, live.
+    </p>
+
+    <p>
+      In the cell, DNA works as a double-stranded helix of B-form DNA — the structure Watson
+      and Crick proposed in 1953. The two strands are coloured differently here so you can
+      see the handedness. Pick one strand and follow it upwards: it turns clockwise. That
+      makes it a <strong>right-handed</strong> helix, and it is worth fixing in your mind
+      now, because in Section III you will meet one that is not.
+    </p>
+
+    <button class="play" data-anim="doubleHelix">
+      <span class="icon">▶</span>
+      <span class="label">Colour the two strands and rotate</span>
+      <span class="dur">9s</span>
+    </button>
+
+    <h3>Backbone outside, bases inside</h3>
+
+    <p>
+      The polar <span class="n-bb">sugar-phosphate backbones</span> form the helical
+      scaffold on the outside of the molecule, in contact with water. The
+      <span class="n-base">bases</span> are stacked in the interior, their planes nearly
+      perpendicular to the helical axis. This arrangement is not accidental: the charged,
+      hydrophilic backbone faces the solvent while the flat, comparatively hydrophobic bases
+      are buried and stacked on one another. Each base is hydrogen bonded to a partner on
+      the opposite strand — shown here as dashed lines, calculated from the actual atomic
+      positions.
+    </p>
+
+    <button class="play" data-anim="backboneBases">
+      <span class="icon">▶</span>
+      <span class="label">Backbone, then bases, then hydrogen bonds</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <p>
+      The two backbones run in opposite directions: one 5′→3′, the other 3′→5′. They are
+      <strong>antiparallel</strong>. You can see this without the labels once you know what
+      to look for — the deoxyribose rings on the two strands point in opposite senses. This
+      is a structural necessity rather than a convention: the bases can only reach across
+      and pair correctly if the strands oppose each other, and it is why a replication fork
+      has to run a leading and a lagging strand.
+    </p>
+
+    <button class="play" data-anim="antiparallel">
+      <span class="icon">▶</span>
+      <span class="label">Label the 5′ and 3′ ends of both strands</span>
+      <span class="dur">12s</span>
+    </button>
+
+    <h3>The numbers, measured live</h3>
+
+    <p>
+      The two figures worth remembering are the <strong>diameter</strong>, about 20 Å, and
+      the <strong>rise</strong> between successive base pairs, about 3.4 Å. With roughly 10
+      base pairs per turn, one complete turn of the helix is about 34 Å. Rather than ask you
+      to take these on trust, the next step measures them on the structure in front of you.
+      (You will see values a little either side of the textbook numbers — real DNA is not
+      perfectly regular, and that variation is itself informative.)
+    </p>
+
+    <button class="play" data-anim="dimensions">
+      <span class="icon">▶</span>
+      <span class="label">Measure the diameter and the base-pair rise</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <h3>Base pairing and complementarity</h3>
+
+    <p>
+      Pairing is stereochemically selective. <span class="n-a">Adenine</span> always pairs
+      with <span class="n-t">thymine</span>, and <span class="n-g">guanine</span> with
+      <span class="n-c">cytosine</span>. A–T pairs are held by two hydrogen bonds, G–C pairs
+      by three. Notice that a purine always faces a pyrimidine, which is why every base pair
+      is the same width and the backbone can run smoothly without bulging or pinching. It
+      also explains, in passing, why GC-rich DNA has a higher melting temperature — more
+      hydrogen bonds per pair to break.
+    </p>
+
+    <button class="play" data-anim="basePairing">
+      <span class="icon">▶</span>
+      <span class="label">Compare A–T and G–C hydrogen bonding</span>
+      <span class="dur">15s</span>
+    </button>
+
+    <p>
+      Because the pairing rules are fixed, the sequence of one strand completely determines
+      the sequence of the other. The strands are <strong>complementary</strong>. Watson and
+      Crick made the point themselves, with conspicuous restraint, in the closing of their
+      1953 paper: this at once suggests a possible copying mechanism for the genetic
+      material.
+    </p>
+
+    <button class="play" data-anim="complementarity">
+      <span class="icon">▶</span>
+      <span class="label">Read one strand, deduce the other</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <p>
+      That copying mechanism is <strong>semi-conservative</strong>. The strands separate;
+      each acts as a template on which a complementary strand is built; the result is two
+      daughter molecules, each retaining one strand of the parent. Meselson and Stahl
+      demonstrated exactly this in 1958 with density labelling, and the reason it works is
+      visible in the structure itself.
+    </p>
+
+    <button class="play" data-anim="replication">
+      <span class="icon">▶</span>
+      <span class="label">Separate the strands and rebuild a partner</span>
+      <span class="dur">16s</span>
+    </button>
+
+    <h3>The grooves — where proteins actually bind</h3>
+
+    <p>
+      Look at where the two glycosidic bonds of a base pair emerge. They are not directly
+      opposite one another; the attachment is asymmetric. That asymmetry cuts two grooves of
+      unequal width into the surface of the helix. In B-DNA both are of similar depth, but
+      the <strong>major groove</strong> is considerably wider than the
+      <strong>minor groove</strong>.
+    </p>
+
+    <button class="play" data-anim="grooves">
+      <span class="icon">▶</span>
+      <span class="label">See the two grooves form</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <p>
+      This is where the section pays off, so it is worth slowing down. A protein searching
+      for a specific sequence cannot open the helix to read the bases — that would cost far
+      too much energy. It has to identify the sequence from the outside, by feeling the
+      edges of the base pairs that form the floors of the grooves. So the question becomes:
+      how much chemical information does each groove edge carry?
+    </p>
+
+    <p>
+      Take a T–A pair. On the <strong>major groove</strong> edge you meet, in order, a methyl
+      group (CH<sub>3</sub>), a hydrogen bond acceptor, a hydrogen bond donor, and a second
+      acceptor. On the <strong>minor groove</strong> edge you meet only an acceptor, a bare
+      hydrogen, and another acceptor.
+    </p>
+
+    <button class="play" data-anim="grooveChemistry">
+      <span class="icon">▶</span>
+      <span class="label">Label the chemical groups on both groove edges</span>
+      <span class="dur">17s</span>
+    </button>
+
+    <p>
+      Now the crucial comparison. Switch that T–A to an A–T and the major groove edge reads
+      in reverse — acceptor, donor, acceptor, methyl — a pattern a protein can distinguish.
+      But the minor groove edge of an A–T pair is acceptor, hydrogen, acceptor: the
+      <em>same</em> as T–A. The minor groove cannot tell the two apart. The same holds for
+      C–G against G–C. The major groove is simply richer in chemical information, and that
+      is why the overwhelming majority of sequence-specific DNA-binding proteins — helix-turn-helix,
+      zinc finger, leucine zipper — insert a recognition element into the major groove.
+    </p>
+
+    <button class="play" data-anim="grooveWidth">
+      <span class="icon">▶</span>
+      <span class="label">Compare backbone separation across each groove</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <p>
+      Finally, remember that the grooves are not features at one point on the molecule. They
+      lie 180° opposite each other and spiral continuously along the helical axis, so a
+      protein binding in the major groove follows it round as it tracks along the DNA.
+    </p>
+
+    <button class="play" data-anim="grooveSpiral">
+      <span class="icon">▶</span>
+      <span class="label">Follow the grooves along the axis</span>
+      <span class="dur">12s</span>
+    </button>
+
+    <div class="study">
+      <h4>For study</h4>
+      <button class="play" data-anim="study" style="margin-bottom:1rem">
+        <span class="icon">▶</span>
+        <span class="label">Free rotation with hydrogen bonds shown</span>
+        <span class="dur">10s</span>
+      </button>
+      <ul>
+        <li>Identify the paired bases, and the atoms involved in each hydrogen bond.</li>
+        <li>For each hydrogen bond, work out which atom is the donor and which the acceptor.</li>
+        <li>For both A–T and G–C pairs, identify the edges that form the floors of the major
+          and minor grooves.</li>
+        <li>Imagine you are a protein that must recognise one particular sequence. List the
+          reasons you will most likely bind in the major groove.</li>
+        <li>Why does the antiparallel arrangement force a replication fork to synthesise one
+          strand continuously and the other in fragments?</li>
+      </ul>
+    </div>
+
+    <div class="study">
+      <h4>Check yourself</h4>
+
+      <div class="q">
+        <p class="stem"><strong>1.</strong> A DNA sample has a high melting temperature.
+          What does that suggest about its sequence?</p>
+        <div class="opts">
+          <button class="opt" data-correct="true" data-why="Correct — G–C pairs have three hydrogen bonds against two, and stack more favourably, so GC-rich DNA takes more energy to separate.">It is rich in G and C</button>
+          <button class="opt" data-correct="false" data-why="The opposite — A–T pairs have only two hydrogen bonds, so AT-rich DNA melts at a lower temperature.">It is rich in A and T</button>
+          <button class="opt" data-correct="false" data-why="Length affects the sharpness of the transition, but the midpoint temperature is governed mainly by base composition.">Only the length matters, not the sequence</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="q">
+        <p class="stem"><strong>2.</strong> Why do most sequence-specific DNA-binding
+          proteins use the major groove?</p>
+        <div class="opts">
+          <button class="opt" data-correct="false" data-why="Both grooves are of similar depth in B-DNA. Depth is what differs between conformers, which is Section III.">It is much deeper than the minor groove</button>
+          <button class="opt" data-correct="true" data-why="Correct — the major groove edge distinguishes all four pair orientations; the minor groove edge cannot separate A–T from T–A.">Its base-pair edges carry more distinguishing chemical detail</button>
+          <button class="opt" data-correct="false" data-why="The backbone charge is the same around the whole molecule; it is not what makes the major groove informative.">The backbone is more negatively charged there</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="q">
+        <p class="stem"><strong>3.</strong> One strand reads 5′-GCATTA-3′. What is its
+          complement, written 5′→3′?</p>
+        <div class="opts">
+          <button class="opt" data-correct="false" data-why="That is the complement read 3′→5′. Written 5′→3′ by convention it must be reversed.">5′-CGTAAT-3′</button>
+          <button class="opt" data-correct="true" data-why="Correct — complement each base and reverse the order, because the strands are antiparallel.">5′-TAATGC-3′</button>
+          <button class="opt" data-correct="false" data-why="That is the original sequence reversed, without complementing the bases.">5′-ATTACG-3′</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+    </div>
+
+    <nav class="pager">
+      <a href="section1.html">← I. The DNA Polymer</a>
+      <a href="section3.html">III. DNA Conformers →</a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="js/3Dmol-min.js"></script>
+<script src="js/structures.js"></script>
+<script src="js/molviewer.js"></script>
+<script src="js/animations-2.js"></script>
+<script src="js/tutorial.js"></script>
+</body>
+</html>

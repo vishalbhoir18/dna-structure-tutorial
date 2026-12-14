@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I. The DNA Polymer — An Introduction to DNA Structure</title>
+<meta name="description" content="What a deoxyribonucleotide is made of, the glycosidic bond, the phosphodiester linkage, and why a DNA strand has a direction. Interactive 3D.">
+<meta name="author" content="Vishal Bhoir">
+<meta name="theme-color" content="#3c335d">
+<link rel="canonical" href="https://vishalbhoir18.github.io/dna-structure-tutorial/section1.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="An Introduction to DNA Structure">
+<meta property="og:title" content="I. The DNA Polymer — An Introduction to DNA Structure">
+<meta property="og:description" content="What a deoxyribonucleotide is made of, the glycosidic bond, the phosphodiester linkage, and why a DNA strand has a direction. Interactive 3D.">
+<meta property="og:url" content="https://vishalbhoir18.github.io/dna-structure-tutorial/section1.html">
+<meta property="og:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rotating 3D model of the B-DNA double helix beside the title An Introduction to DNA Structure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I. The DNA Polymer — An Introduction to DNA Structure">
+<meta name="twitter:description" content="What a deoxyribonucleotide is made of, the glycosidic bond, the phosphodiester linkage, and why a DNA strand has a direction. Interactive 3D.">
+<meta name="twitter:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<link rel="stylesheet" href="css/tutorial.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <h1>An Introduction to DNA Structure</h1>
+    <nav>
+      <a href="index.html">Contents</a>
+      <a href="section1.html" aria-current="page">I. The Polymer</a>
+      <a href="section2.html">II. The Double Helix</a>
+      <a href="section3.html">III. Conformers</a>
+      <a href="#" id="themeToggle" role="button">◐</a>
+    </nav>
+  </div>
+</header>
+
+<main class="tutorial">
+
+  <!-- ============ 3D stage ============ -->
+  <div class="stage">
+    <div class="viewer-shell">
+      <div class="viewer" id="viewer"
+           data-pdb="pdbs/atcg.pdb"
+           data-ready="A short single strand of DNA. Drag to rotate, scroll to zoom."></div>
+      <div class="caption-bar">
+        <span class="dot"></span>
+        <span class="caption-text">Loading molecule…</span>
+      </div>
+    </div>
+    <div class="stage-tools">
+      <button class="tool-btn" id="resetBtn">Reset view</button>
+      <button class="tool-btn" id="spinBtn" aria-pressed="false">Spin</button>
+    </div>
+    <p class="hint">
+      Drag to rotate · scroll or pinch to zoom · the molecule stays on screen as you read.
+    </p>
+  </div>
+
+  <!-- ============ narrative ============ -->
+  <div class="narrative">
+
+    <h2>I. The DNA Polymer</h2>
+    <p class="kicker">Section one of three · about 15 minutes</p>
+
+    <p>
+      The molecule in the viewer is a short stretch of a <em>single</em> strand of DNA —
+      just four units long. Before we can talk about double helices, base pairing or replication,
+      we need to be comfortable with what a single strand is actually made of, because
+      everything that follows is a consequence of this chemistry.
+    </p>
+
+    <p>
+      DNA is a polymer. Like any polymer it is built by joining one kind of monomer over and
+      over, and the monomer here is the <strong>deoxyribonucleotide</strong>. The atoms are
+      shown in the standard CPK colouring you will meet in every database and textbook you
+      use from here on: <span class="n-base" style="color:#777">carbon grey</span>,
+      <span class="n-n">nitrogen blue</span>, <span class="n-o">oxygen red</span>,
+      <span class="n-p">phosphorus orange</span>. Hydrogen atoms are left out throughout
+      this tutorial, purely so you can see the skeleton clearly.
+    </p>
+
+    <p>
+      In the tetramer shown, each of the four possible building blocks appears once:
+      <span class="n-a">dA</span>, <span class="n-t">dT</span>,
+      <span class="n-c">dC</span> and <span class="n-g">dG</span>.
+    </p>
+
+    <button class="play" data-anim="polymer">
+      <span class="icon">▶</span>
+      <span class="label">Colour the four nucleotides and rotate</span>
+      <span class="dur">6s</span>
+    </button>
+
+    <h3>What one nucleotide is made of</h3>
+
+    <p>
+      Every deoxyribonucleotide has exactly three parts: a
+      <span class="n-base">nitrogenous base</span>, a
+      <span class="n-sugar">deoxyribose sugar</span>, and a
+      <span class="n-p">phosphate</span> group. Watch the cytidine unit being taken apart into
+      those three pieces. Note the numbering of the sugar carbons, 1′ through 5′ — the prime
+      symbol distinguishes sugar carbons from the atoms of the base, which are numbered
+      without primes. That convention matters more than it looks; almost every direction in
+      molecular biology is stated in terms of it.
+    </p>
+
+    <button class="play" data-anim="parts">
+      <span class="icon">▶</span>
+      <span class="label">Break a nucleotide into base, sugar and phosphate</span>
+      <span class="dur">18s</span>
+    </button>
+
+    <p>
+      The <span class="n-base">base</span> is attached to the
+      <span class="n-sugar">sugar</span> through a <strong>glycosidic bond</strong> — a bond
+      between a nitrogen of the base and the <span style="color:#777">1′ carbon</span> of the
+      deoxyribose. For pyrimidines like cytosine and thymine that nitrogen is N1; for the
+      larger purines, adenine and guanine, it is N9.
+    </p>
+
+    <button class="play" data-anim="glycosidic">
+      <span class="icon">▶</span>
+      <span class="label">Find the glycosidic bond</span>
+      <span class="dur">9s</span>
+    </button>
+
+    <h3>How the units are joined</h3>
+
+    <p>
+      Now the linkage that makes it a polymer. The <span style="color:#777">5′ carbon</span> of
+      each <span class="n-sugar">sugar</span> connects through an
+      <span class="n-o">oxygen</span> to a <span class="n-p">phosphorus</span> — an ester bond.
+      That same phosphorus is in turn bonded to the <span class="n-o">3′ oxygen</span> of the
+      next nucleotide down the chain.
+    </p>
+
+    <button class="play" data-anim="phosphodiester">
+      <span class="icon">▶</span>
+      <span class="label">Follow the 5′ O — P — 3′ O linkage</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <p>
+      One phosphorus, two ester bonds: hence <strong><span class="n-p">phospho</span><span
+      class="n-o">diester</span> linkage</strong>. It is worth pausing on why this is a good
+      choice of chemistry for a genetic material. The linkage is stable enough to survive in
+      a cell for a long time, yet a specific enzyme can cut it at a specific place. And
+      because the phosphate keeps a negative charge at physiological pH, the whole polymer is
+      strongly polyanionic — which is why DNA runs towards the anode in gel electrophoresis,
+      binds so readily to positively charged proteins, and needs cations or histone-like
+      proteins to be packed tightly.
+    </p>
+
+    <button class="play" data-anim="backboneTrace">
+      <span class="icon">▶</span>
+      <span class="label">Trace the linkage down the whole chain</span>
+      <span class="dur">9s</span>
+    </button>
+
+    <h3>A repeating scaffold carrying a variable message</h3>
+
+    <p>
+      Step back and the molecule resolves into two components. There is a
+      <span class="n-bb">sugar-phosphate backbone</span> which is chemically identical in
+      every unit — sugar, phosphate, sugar, phosphate, all the way down. And hanging off it
+      is a series of bases which <em>differ</em>. The backbone is the scaffold; the sequence
+      of bases is the information.
+    </p>
+
+    <button class="play" data-anim="backboneVsBases">
+      <span class="icon">▶</span>
+      <span class="label">Separate the backbone from the bases</span>
+      <span class="dur">10s</span>
+    </button>
+
+    <p>
+      One more consequence of the linkage, and it is the one students most often lose marks
+      on. Because the phosphate always joins a 5′ carbon to a 3′ carbon, the two ends of a
+      strand are not the same. One end has a free 5′ phosphate, the other a free 3′ hydroxyl.
+      The strand therefore has a <strong>direction</strong>, written 5′→3′. DNA polymerase
+      adds nucleotides only to a free 3′ end; sequences are written 5′→3′ by convention
+      unless stated otherwise. Get into the habit now of asking, of any strand you are shown,
+      which end is which.
+    </p>
+
+    <div class="study">
+      <h4>For study</h4>
+      <button class="play" data-anim="study" style="margin-bottom:1rem">
+        <span class="icon">▶</span>
+        <span class="label">Free rotation in CPK colours</span>
+        <span class="dur">12s</span>
+      </button>
+      <ul>
+        <li>Identify the four nitrogenous bases. Which two are purines, and how can you tell
+          by eye?</li>
+        <li>Find the 5′ and 3′ carbons of each deoxyribose.</li>
+        <li>Identify the phosphodiester linkages joining the nucleotides.</li>
+        <li>Reading from the top of the molecule to the bottom, is the backbone running
+          5′→3′ or 3′→5′? What did you look at to decide?</li>
+      </ul>
+    </div>
+
+    <div class="study">
+      <h4>Check yourself</h4>
+
+      <div class="q">
+        <p class="stem"><strong>1.</strong> Which atoms are joined by a glycosidic bond?</p>
+        <div class="opts">
+          <button class="opt" data-correct="false" data-why="That describes the ester bond within the phosphodiester linkage, not the glycosidic bond.">A phosphorus and a 5′ oxygen</button>
+          <button class="opt" data-correct="true" data-why="Correct — a nitrogen of the base (N1 in pyrimidines, N9 in purines) to the 1′ carbon of deoxyribose.">A nitrogen of the base and the 1′ carbon of the sugar</button>
+          <button class="opt" data-correct="false" data-why="Bases on opposite strands are held by hydrogen bonds, which are not covalent — and this is a single strand.">Two bases on opposite strands</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="q">
+        <p class="stem"><strong>2.</strong> Why is DNA negatively charged at physiological pH?</p>
+        <div class="opts">
+          <button class="opt" data-correct="false" data-why="The bases are close to neutral at physiological pH; their ring nitrogens are not appreciably ionised.">The nitrogenous bases carry a negative charge</button>
+          <button class="opt" data-correct="true" data-why="Correct — and this is what makes DNA migrate towards the anode in electrophoresis and bind cationic proteins.">Each phosphate in the backbone is deprotonated</button>
+          <button class="opt" data-correct="false" data-why="The deoxyribose hydroxyls are not ionised at pH 7.">The deoxyribose hydroxyl groups lose protons</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="q">
+        <p class="stem"><strong>3.</strong> A single strand is written ATGC. Without further
+          information, which end is the A at?</p>
+        <div class="opts">
+          <button class="opt" data-correct="true" data-why="Correct — by convention sequences are written 5′→3′ unless stated otherwise, so A is at the 5′ end.">The 5′ end</button>
+          <button class="opt" data-correct="false" data-why="That would be true only if the sequence were explicitly labelled 3′→5′.">The 3′ end</button>
+          <button class="opt" data-correct="false" data-why="There is a convention, and relying on it is standard practice — though a well-written sequence labels its ends.">There is no way to tell</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+    </div>
+
+    <nav class="pager">
+      <a href="index.html">← Contents</a>
+      <a href="section2.html">II. The B-DNA Double Helix →</a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="js/3Dmol-min.js"></script>
+<script src="js/structures.js"></script>
+<script src="js/molviewer.js"></script>
+<script src="js/animations-1.js"></script>
+<script src="js/tutorial.js"></script>
+</body>
+</html>

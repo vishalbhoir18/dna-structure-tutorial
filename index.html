@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Introduction to DNA Structure</title>
+<meta name="description" content="An interactive 3D tutorial for undergraduate biological sciences students: from a single nucleotide to the B-DNA double helix and the A, B and Z conformers, on real atomic coordinates.">
+<meta name="author" content="Vishal Bhoir">
+<meta name="theme-color" content="#3c335d">
+<link rel="canonical" href="https://vishalbhoir18.github.io/dna-structure-tutorial/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="An Introduction to DNA Structure">
+<meta property="og:title" content="An Introduction to DNA Structure">
+<meta property="og:description" content="An interactive 3D tutorial for undergraduate biological sciences students: from a single nucleotide to the B-DNA double helix and the A, B and Z conformers, on real atomic coordinates.">
+<meta property="og:url" content="https://vishalbhoir18.github.io/dna-structure-tutorial/">
+<meta property="og:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rotating 3D model of the B-DNA double helix beside the title An Introduction to DNA Structure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="An Introduction to DNA Structure">
+<meta name="twitter:description" content="An interactive 3D tutorial for undergraduate biological sciences students: from a single nucleotide to the B-DNA double helix and the A, B and Z conformers, on real atomic coordinates.">
+<meta name="twitter:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<link rel="stylesheet" href="css/tutorial.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <h1>An Introduction to DNA Structure</h1>
+    <nav>
+      <a href="index.html" aria-current="page">Contents</a>
+      <a href="section1.html">I. The Polymer</a>
+      <a href="section2.html">II. The Double Helix</a>
+      <a href="section3.html">III. Conformers</a>
+      <a href="#" id="themeToggle" role="button">◐</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Decorative background: the real B-DNA coordinates, turning slowly.
+     aria-hidden and pointer-events:none — it is scenery, not content. -->
+<div class="bg-dna" aria-hidden="true">
+  <div class="bg-dna-helix" id="bgHelix"></div>
+  <div class="bg-dna-veil"></div>
+</div>
+
+<main class="landing">
+
+  <h1>An Introduction to DNA Structure</h1>
+  <p class="sub">An interactive tutorial for undergraduate biological sciences students</p>
+
+  <p>
+    This tutorial builds up the structure of DNA from a single nucleotide to the
+    double helix, and finally to the three conformers the molecule can adopt. Every
+    structure on these pages is a real set of atomic coordinates that you can rotate,
+    zoom and inspect for yourself — not a drawing.
+  </p>
+
+  <p>
+    Work through the sections in order. Each one pairs an interactive molecule with a
+    short piece of reading; the buttons in the text drive the molecule.
+    Nothing needs to be installed, and it works on a phone as well as a laptop.
+  </p>
+
+  <div class="toc">
+    <a href="section1.html">
+      <div class="n">Section I · ~15 min</div>
+      <div class="t">The DNA Polymer</div>
+      <div class="d">
+        What a deoxyribonucleotide is made of, the glycosidic bond, the phosphodiester
+        linkage, and why a strand has a direction.
+      </div>
+    </a>
+    <a href="section2.html">
+      <div class="n">Section II · ~20 min</div>
+      <div class="t">The B-DNA Double Helix</div>
+      <div class="d">
+        Antiparallel strands, base pairing and hydrogen bonding, complementarity and
+        replication, and the chemistry of the major and minor grooves.
+      </div>
+    </a>
+    <a href="section3.html">
+      <div class="n">Section III · ~10 min</div>
+      <div class="t">DNA Conformers</div>
+      <div class="d">
+        A-, B- and Z-DNA compared side by side: handedness, groove geometry and base tilt.
+      </div>
+    </a>
+  </div>
+
+  <h3 style="font-family:var(--font-ui);font-size:1rem;margin-top:2.5rem">How to use it</h3>
+  <p>
+    Drag the molecule to rotate it, scroll or pinch to zoom. A button plays a short
+    animated sequence and writes what is happening into the caption strip under the
+    viewer; clicking the same button again stops it, and <em>Reset view</em> puts
+    everything back. The self-check questions at the end of each section are there to
+    be got wrong — the feedback is the point.
+  </p>
+
+  <div class="colophon">
+    <p>
+      An Introduction to DNA Structure App © 2026 by
+      <a href="https://linktr.ee/thebioway">Vishal Bhoir</a> is licensed under
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+    </p>
+  </div>
+
+</main>
+
+<script src="js/3Dmol-min.js"></script>
+<script src="js/structures.js"></script>
+<script src="js/molviewer.js"></script>
+<script src="js/bg-helix.js"></script>
+<script src="js/tutorial.js"></script>
+</body>
+</html>

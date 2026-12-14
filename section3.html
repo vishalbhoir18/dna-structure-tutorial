@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>III. DNA Conformers — An Introduction to DNA Structure</title>
+<meta name="description" content="A-, B- and Z-DNA compared side by side in 3D: handedness, groove geometry and base tilt.">
+<meta name="author" content="Vishal Bhoir">
+<meta name="theme-color" content="#3c335d">
+<link rel="canonical" href="https://vishalbhoir18.github.io/dna-structure-tutorial/section3.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="An Introduction to DNA Structure">
+<meta property="og:title" content="III. DNA Conformers — An Introduction to DNA Structure">
+<meta property="og:description" content="A-, B- and Z-DNA compared side by side in 3D: handedness, groove geometry and base tilt.">
+<meta property="og:url" content="https://vishalbhoir18.github.io/dna-structure-tutorial/section3.html">
+<meta property="og:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rotating 3D model of the B-DNA double helix beside the title An Introduction to DNA Structure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="III. DNA Conformers — An Introduction to DNA Structure">
+<meta name="twitter:description" content="A-, B- and Z-DNA compared side by side in 3D: handedness, groove geometry and base tilt.">
+<meta name="twitter:image" content="https://vishalbhoir18.github.io/dna-structure-tutorial/og-image.jpg">
+<link rel="stylesheet" href="css/tutorial.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <h1>An Introduction to DNA Structure</h1>
+    <nav>
+      <a href="index.html">Contents</a>
+      <a href="section1.html">I. The Polymer</a>
+      <a href="section2.html">II. The Double Helix</a>
+      <a href="section3.html" aria-current="page">III. Conformers</a>
+      <a href="#" id="themeToggle" role="button">◐</a>
+    </nav>
+  </div>
+</header>
+
+<main class="tutorial">
+
+  <div class="stage">
+    <div class="viewer-shell">
+      <div class="viewer-grid">
+        <div class="cell">
+          <span class="cell-label">A-DNA</span>
+          <div class="viewer" data-panel="a" data-pdb="pdbs/adna.pdb"
+               data-ready="Three conformers side by side. Buttons act on all three at once."></div>
+        </div>
+        <div class="cell">
+          <span class="cell-label">Z-DNA</span>
+          <div class="viewer" data-panel="z" data-pdb="pdbs/zdna.pdb"></div>
+        </div>
+        <div class="cell">
+          <span class="cell-label">B-DNA</span>
+          <div class="viewer" data-panel="b" data-pdb="pdbs/bdna.pdb"></div>
+        </div>
+      </div>
+      <div class="caption-bar">
+        <span class="dot"></span>
+        <span class="caption-text">Loading molecules…</span>
+      </div>
+    </div>
+    <div class="stage-tools">
+      <button class="tool-btn" id="resetBtn">Reset view</button>
+      <button class="tool-btn" id="spinBtn" aria-pressed="false">Spin all</button>
+    </div>
+    <p class="hint">
+      Each panel rotates independently — drag one to compare it against the others.
+    </p>
+  </div>
+
+  <div class="narrative">
+
+    <h2>III. DNA Conformers</h2>
+    <p class="kicker">Section three of three · about 10 minutes</p>
+
+    <p>
+      Everything in Section II described B-DNA, and with good reason: B is the form DNA
+      takes in the cell under physiological conditions. But the double helix is not rigid,
+      and two other double-stranded conformations are well characterised. All three are
+      shown here at once — <strong>A-DNA</strong> and <strong>Z-DNA</strong> on the left,
+      <strong>B-DNA</strong> on the right for comparison.
+    </p>
+
+    <p>
+      B-DNA is the primary form <em>in vivo</em>. A-DNA appears when B-DNA is
+      <strong>dehydrated</strong>, and, importantly for you, it is the conformation adopted
+      by DNA–RNA hybrid molecules in cells — so it is the shape of the duplex at a
+      transcription bubble and at an RNA primer during replication. Z-DNA can arise in
+      GC-rich stretches of chromosomal DNA, particularly under torsional stress.
+    </p>
+
+    <button class="play" data-anim="compare" data-target="all"
+            data-caption="All three conformers, turning together for comparison.">
+      <span class="icon">▶</span>
+      <span class="label">Rotate all three together</span>
+      <span class="dur">13s</span>
+    </button>
+
+    <h3>Handedness</h3>
+
+    <p>
+      Start with the most striking difference. A-DNA and B-DNA are both
+      <strong>right-handed</strong> helices. Z-DNA is <strong>left-handed</strong> — it
+      twists the other way. Its name comes from the backbone, which does not follow a smooth
+      curve but instead traces a zig-zag, because the sugar-phosphate repeat alternates
+      between two conformations rather than repeating every residue. Follow the highlighted
+      backbone of each and compare the direction of the twist.
+    </p>
+
+    <button class="play" data-anim="handedness" data-target="all"
+            data-caption="Backbones only. A and B twist to the right; Z twists to the left.">
+      <span class="icon">▶</span>
+      <span class="label">Compare the backbone twist</span>
+      <span class="dur">15s</span>
+    </button>
+
+    <h3>The grooves are where they really differ</h3>
+
+    <p>
+      In B-DNA the major and minor grooves are of similar depth, and the major groove is the
+      wider of the two. The other two conformers redistribute that geometry drastically.
+    </p>
+
+    <p>
+      <strong>A-DNA</strong> has a <em>cavernous</em> major groove and a minor groove that is
+      quite shallow. <strong>Z-DNA</strong> has the opposite arrangement: a deep, narrow
+      minor groove, and a major groove so shallow that the bases are effectively pushed out
+      onto the surface of the molecule. Filling the atoms in makes the difference obvious.
+    </p>
+
+    <button class="play" data-anim="grooves" data-target="all"
+            data-caption="Space-filling. Look at the depth and width of the grooves in each.">
+      <span class="icon">▶</span>
+      <span class="label">Fill in the atoms and compare grooves</span>
+      <span class="dur">14s</span>
+    </button>
+
+    <h3>Where the bases sit</h3>
+
+    <p>
+      The differences in groove geometry come from where the base pairs sit relative to the
+      helical axis. In <strong>B-DNA</strong>, the axis runs straight through the centre of
+      each base pair, and the bases are nearly perpendicular to it. In
+      <strong>A-DNA</strong>, the axis is displaced into the major groove, so the base pairs
+      are pushed out towards the surface of the minor groove — and they are noticeably
+      <strong>tilted</strong>, by roughly 13° to 19°, rather than sitting square to the axis.
+    </p>
+
+    <button class="play" data-anim="baseTilt" data-target="all"
+            data-caption="Bases coloured, backbone faded. Watch how each set stacks.">
+      <span class="icon">▶</span>
+      <span class="label">Show the bases against a faded backbone</span>
+      <span class="dur">13s</span>
+    </button>
+
+    <p>
+      Looking straight down the axis makes the point differently: B-DNA shows a small,
+      roughly filled centre; A-DNA has a distinctly open channel through the middle where
+      the axis has moved out of the base pairs.
+    </p>
+
+    <button class="play" data-anim="downAxis" data-target="all"
+            data-caption="Looking straight down the helix axis of each conformer.">
+      <span class="icon">▶</span>
+      <span class="label">Look down the helical axis</span>
+      <span class="dur">13s</span>
+    </button>
+
+    <h3>One at a time</h3>
+
+    <p>
+      It is easier to study a single conformer on its own. These three buttons turn one
+      panel at a time; you can also simply drag any panel to rotate it by hand.
+    </p>
+
+    <button class="play" data-anim="spin" data-target="a"
+            data-caption="A-DNA: right-handed, deep major groove, shallow minor groove, tilted bases.">
+      <span class="icon">▶</span>
+      <span class="label">A-DNA on its own</span>
+      <span class="dur">16s</span>
+    </button>
+
+    <button class="play" data-anim="spin" data-target="b"
+            data-caption="B-DNA: right-handed, grooves of similar depth, bases square to the axis.">
+      <span class="icon">▶</span>
+      <span class="label">B-DNA on its own</span>
+      <span class="dur">16s</span>
+    </button>
+
+    <button class="play" data-anim="spin" data-target="z"
+            data-caption="Z-DNA: left-handed, zig-zag backbone, deep minor groove.">
+      <span class="icon">▶</span>
+      <span class="label">Z-DNA on its own</span>
+      <span class="dur">16s</span>
+    </button>
+
+    <div class="study">
+      <h4>For study</h4>
+      <ul>
+        <li>Compare and contrast the major structural features of A-, B- and Z-DNA:
+          handedness, groove depth and width, and the position of the bases.</li>
+        <li>Why might removing water from B-DNA push it into the A conformation? Think about
+          what the backbone phosphates need in order to stay hydrated and separated.</li>
+        <li>DNA–RNA hybrids adopt the A conformation. What is present in RNA but not DNA,
+          and why would that favour A over B?</li>
+        <li>Z-DNA is favoured in alternating purine–pyrimidine sequences such as
+          CGCGCG. Given that its backbone repeat alternates, can you see why?</li>
+      </ul>
+    </div>
+
+    <div class="study">
+      <h4>Check yourself</h4>
+
+      <div class="q">
+        <p class="stem"><strong>1.</strong> Which conformer is left-handed?</p>
+        <div class="opts">
+          <button class="opt" data-correct="false" data-why="A-DNA is right-handed, like B.">A-DNA</button>
+          <button class="opt" data-correct="false" data-why="B-DNA is right-handed — the standard form in the cell.">B-DNA</button>
+          <button class="opt" data-correct="true" data-why="Correct — Z-DNA is left-handed, with a zig-zag backbone that gives it its name.">Z-DNA</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="q">
+        <p class="stem"><strong>2.</strong> An RNA polymerase is transcribing a gene. What
+          conformation is the DNA–RNA hybrid in the transcription bubble likely to adopt?</p>
+        <div class="opts">
+          <button class="opt" data-correct="true" data-why="Correct — the 2′-OH of RNA cannot be accommodated in B-form geometry, so hybrids adopt the A conformation.">A-form</button>
+          <button class="opt" data-correct="false" data-why="B-form is the conformation of ordinary double-stranded DNA, but an RNA-containing duplex cannot adopt it.">B-form</button>
+          <button class="opt" data-correct="false" data-why="Z-form arises in GC-rich DNA under torsional stress, not in ordinary DNA–RNA hybrids.">Z-form</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="q">
+        <p class="stem"><strong>3.</strong> In which conformer does the helical axis pass
+          through the major groove rather than through the base pairs?</p>
+        <div class="opts">
+          <button class="opt" data-correct="true" data-why="Correct — that displacement is what leaves A-DNA with a deep major groove, a shallow minor groove and an open channel down the middle.">A-DNA</button>
+          <button class="opt" data-correct="false" data-why="In B-DNA the axis runs through the centre of each base pair.">B-DNA</button>
+          <button class="opt" data-correct="false" data-why="Z-DNA has the bases displaced towards the surface, but its distinguishing feature is the deep minor groove and left-handed twist.">Z-DNA</button>
+        </div>
+        <p class="feedback"></p>
+      </div>
+    </div>
+
+    <nav class="pager">
+      <a href="section2.html">← II. The B-DNA Double Helix</a>
+      <a href="index.html">Back to contents →</a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="js/3Dmol-min.js"></script>
+<script src="js/structures.js"></script>
+<script src="js/molviewer.js"></script>
+<script src="js/animations-3.js"></script>
+<script src="js/tutorial.js"></script>
+</body>
+</html>

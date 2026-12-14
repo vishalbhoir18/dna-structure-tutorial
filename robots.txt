@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vishalbhoir18.github.io/dna-structure-tutorial/sitemap.xml
